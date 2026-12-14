@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img" aria-label="Pharmacy medicine bottle">
+  <rect width="180" height="180" rx="28" fill="#eef6f3"/>
+  <rect x="69" y="28" width="42" height="18" rx="6" fill="#315863"/>
+  <rect x="62" y="44" width="56" height="18" rx="5" fill="#b8d5cf"/>
+  <rect x="50" y="60" width="80" height="82" rx="18" fill="#fff" stroke="#b8d5cf" stroke-width="4"/>
+  <rect x="62" y="82" width="56" height="38" rx="8" fill="#7fb6ab"/>
+  <rect x="78" y="90" width="24" height="22" rx="11" fill="#fff"/>
+  <rect x="86" y="94" width="8" height="14" rx="4" fill="#0f766e"/>
+</svg>

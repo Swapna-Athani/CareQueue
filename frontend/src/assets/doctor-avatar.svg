@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Doctor portrait">
+  <rect width="160" height="160" rx="80" fill="#dff1ed"/>
+  <circle cx="80" cy="58" r="32" fill="#9bbdb7"/>
+  <path d="M38 144c6-42 20-61 42-61s36 19 42 61" fill="#397a70"/>
+  <path d="M61 48c3-21 15-32 28-32 14 0 25 11 28 32-15-8-40-8-56 0z" fill="#315863"/>
+  <rect x="73" y="91" width="14" height="43" rx="7" fill="#fff" opacity=".9"/>
+  <rect x="63" y="106" width="34" height="10" rx="5" fill="#fff" opacity=".9"/>
+  <circle cx="70" cy="58" r="3" fill="#315863"/>
+  <circle cx="90" cy="58" r="3" fill="#315863"/>
+</svg>

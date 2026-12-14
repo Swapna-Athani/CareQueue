@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 150" role="img" aria-label="Empty appointment queue">
+  <circle cx="110" cy="75" r="58" fill="#edf6f4"/>
+  <rect x="55" y="34" width="110" height="82" rx="12" fill="#fff" stroke="#b4ccc7" stroke-width="4"/>
+  <path d="M55 57h110" stroke="#b4ccc7" stroke-width="4"/>
+  <circle cx="72" cy="46" r="4" fill="#6da69c"/>
+  <circle cx="86" cy="46" r="4" fill="#6da69c"/>
+  <path d="M78 74h64M78 88h48M78 102h58" stroke="#d7e5e2" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="164" cy="43" r="18" fill="#dff2ed" stroke="#79aaa1" stroke-width="3"/>
+  <path d="M164 35v16M156 43h16" stroke="#0f766e" stroke-width="4" stroke-linecap="round"/>
+</svg>
